@@ -1,70 +1,117 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
-    <title>Halaman Tanpa CSS</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brand - Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- HEADER / NAVIGATION -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">Brand</div>
+            <nav class="nav-menu">
+                <a href="#home">Header</a>
+                <a href="#biodata">Biodata</a>
+                <a href="#portfolio">Portofolio</a>
+            </nav>
+        </div>
+    </header>
 
-<!-- SECTION 1: MENU -->
-<table border="1" width="100%">
-    <tr>
-        <td align="center"><a href="#home">home</a></td>
-        <td align="center"><a href="#about">About</a></td>
-        <td align="center"><a href="#biodata">Biodata</a></td>
-        <td align="center"><a href="#portfolio">Portfolio</a></td>
-    </tr>
-</table>
-<br>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>Selamat Datang di Website Saya</h1>
+                <p>Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks seperti ini.</p>
+                <button class="btn-primary">Pelajari Lebih Lanjut</button>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop" alt="Profile Photo">
+            </div>
+        </div>
+    </section>
 
-<!-- SECTION 2: JUDUL DI KIRI, GAMBAR DI KANAN -->
-<table border="1" width="100%">
-    <tr>
-        <td width="50%">
-            <h2>Judul Halaman</h2>
-            <p>Ini adalah deskripsi singkat tentang halaman ini.</p>
-        </td>
-        <td width="50%" align="center">
-            <img src="https://via.placeholder.com/250" alt="Gambar" width="250">
-        </td>
-    </tr>
-</table>
-<br>
+    <!-- ABOUT ME / BIODATA SECTION -->
+    <section id="biodata" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">A brief introduction about myself</p>
+            
+            <div class="biodata-grid">
+                <div class="biodata-card">
+                    <div class="card-label">Full Name:</div>
+                    <div class="card-value">Dodi</div>
+                </div>
+                <div class="biodata-card">
+                    <div class="card-label">Education:</div>
+                    <div class="card-value">S1 Informatika</div>
+                </div>
+                <div class="biodata-card">
+                    <div class="card-label">Pekerjaan:</div>
+                    <div class="card-value">Programmer</div>
+                </div>
+                <div class="biodata-card">
+                    <div class="card-label">Contact:</div>
+                    <div class="card-value">dodi@example.com</div>
+                </div>
+                <div class="biodata-card">
+                    <div class="card-label">Hobi:</div>
+                    <div class="card-value">Membaca, Coding</div>
+                </div>
+                <div class="biodata-card">
+                    <div class="card-label">Alamat:</div>
+                    <div class="card-value">Jakarta</div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<!-- SECTION 3: BIODATA DENGAN 6 BOX -->
-<table border="1" width="100%">
-    <tr>
-        <td align="center">Nama</td>
-        <td align="center">Umur</td>
-        <td align="center">Alamat</td>
-    </tr>
-    <tr>
-        <td align="center">Email</td>
-        <td align="center">Hobi</td>
-        <td align="center">Keahlian</td>
-    </tr>
-</table>
-<br>
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portofolio</h2>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500&h=300&fit=crop" alt="Project 1">
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Project 1</h3>
+                        <p>Deskripsi proyek 1</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=500&h=300&fit=crop" alt="Project 2">
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Project 2</h3>
+                        <p>Deskripsi proyek 2</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?w=500&h=300&fit=crop" alt="Project 3">
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Project 3</h3>
+                        <p>Deskripsi proyek 3</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<!-- SECTION 4: PORTOFOLIO -->
-<table border="1" width="100%">
-    <tr>
-        <td colspan="3" align="center"><h3>Portofolio</h3></td>
-    </tr>
-    <tr>
-        <td align="center">
-            <img src="https://via.placeholder.com/150" width="150"><br>
-            Proyek 1
-        </td>
-        <td align="center">
-            <img src="https://via.placeholder.com/150" width="150"><br>
-            Proyek 2
-        </td>
-        <td align="center">
-            <img src="https://via.placeholder.com/150" width="150"><br>
-            Proyek 3
-        </td>
-    </tr>
-</table>
-
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Dodi. All rights reserved</p>
+        </div>
+    </footer>
 </body>
 </html>
